@@ -1,0 +1,44 @@
+# Unity'nin oluşturduğu devasa ve gereksiz geçici klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Visual Studio ve diğer kod editörü önbellekleri (Senin klasördeki .vs klasörü gibi)
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+
+# Otomatik oluşturulan proje dosyaları (*.sln ve *.csproj dosyaların gibi)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Gereksiz meta ve derleme dosyaları
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# Çıktı dosyaları
+*.apk
+*.aab
+*.unitypackage
+*.app
